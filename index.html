@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClassF Academy — แพลตฟอร์มคอร์สเรียนออนไลน์ ม.1 – ม.6</title>
+  <meta name="description" content="ต้นแบบแพลตฟอร์มการเรียนออนไลน์สำหรับนักเรียน ม.1 ถึง ม.6 แบ่ง 3 หมวดหลัก ภาษาไทย คณิตศาสตร์ และภาษาอังกฤษ พร้อมระบบล็อกอิน ถาม-ตอบ ให้คะแนน และเฉลยละเอียด" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="ClassF Academy หน้าแรก">
+        <span class="brand-mark">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            <path d="M9 8h6"></path>
+            <path d="M9 12h4"></path>
+          </svg>
+        </span>
+        <span class="brand-text">ClassF <span class="brand-sub">Academy</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="เมนูหลัก">
+        <a href="#subjects" class="nav-link">หมวดวิชา</a>
+        <a href="#courses" class="nav-link">คอร์สเรียน</a>
+        <a href="#pricing" class="nav-link">ราคาและแพ็กเกจ</a>
+        <a href="#quiz" class="nav-link">ทดลองทำข้อสอบ</a>
+        <a href="#qa" class="nav-link">ถาม-ตอบ</a>
+      </nav>
+
+      <div class="nav-actions" id="navActions">
+        <button class="btn btn-ghost btn-sm hide-mobile" id="btnPresentationJump" type="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+            <path d="M8 21h8"></path>
+            <path d="M12 17v4"></path>
+          </svg>
+          สรุปโครงการ
+        </button>
+        <div id="authArea">
+          <button class="btn btn-primary btn-sm" id="btnOpenLogin" type="button">เข้าสู่ระบบ</button>
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="เปิดเมนูนำทาง">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16"></path>
+            <path d="M4 12h16"></path>
+            <path d="M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO PRESENTATION ==================== -->
+    <section class="hero">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="hero-grid-pattern"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Mockup Presentation • สำหรับนักเรียน ม.1 – ม.6
+          </div>
+          <h1 class="hero-title">
+            เรียนรู้ครบทุกก้าว<br />
+            ตั้งแต่ <span class="text-gradient">ม.1 ถึง ม.6</span><br />
+            ในที่เดียวที่เข้าใจง่าย
+          </h1>
+          <p class="hero-subtitle">
+            แพลตฟอร์มคอร์สเรียนออนไลน์ที่ออกแบบอย่างมืออาชีพ ครอบคลุม 3 วิชาหลัก
+            <strong>ภาษาไทย • คณิตศาสตร์ • ภาษาอังกฤษ</strong> พร้อมระบบล็อกอิน
+            ตารางราคาตามช่วงชั้น แบบทดสอบให้คะแนนอัตโนมัติ และเฉลยละเอียดทุกข้อ
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#courses" class="btn btn-primary btn-lg">
+              สำรวจคอร์สและราคา
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#quiz" class="btn btn-outline btn-lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
+              ทดลองทำแบบทดสอบ
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">ม.1–ม.6</span>
+              <span class="metric-label">ครบทั้ง 6 ระดับชั้น</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value">3 วิชา</span>
+              <span class="metric-label">ไทย • คณิต • อังกฤษ</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value">18 คอร์ส</span>
+              <span class="metric-label">แยกชั้นปีชัดเจน</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value">1,320+</span>
+              <span class="metric-label">ข้อสอบพร้อมเฉลย</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Presentation Interactive Stage -->
+        <div class="hero-stage reveal" data-delay="120">
+          <div class="stage-frame">
+            <div class="stage-topbar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="stage-label" id="stageSlideLabel">ภาพรวมหลักสูตร ม.1 – ม.6</div>
+              <div class="stage-live-pill">LIVE MOCK</div>
+            </div>
+
+            <div class="stage-slides" id="stageSlides">
+              <!-- Slide 1: Curriculum Overview -->
+              <article class="stage-slide active" data-slide="0">
+                <div class="slide-header-row">
+                  <div>
+                    <p class="mini-label">แผนที่การเรียนรู้ต่อเนื่อง</p>
+                    <h3>3 หมวดวิชาหลัก ปูฐานสู่สนามสอบใหญ่</h3>
+                  </div>
+                  <span class="chip chip-soft">ม.ต้น & ม.ปลาย</span>
+                </div>
+                <div class="slide-subject-rows">
+                  <div class="slide-subject-item" style="--accent: #D9533F; --soft: #FFF1EE;">
+                    <div class="sub-dot-icon">ก</div>
+                    <div class="sub-meta">
+                      <strong>ภาษาไทย ม.1 – ม.6</strong>
+                      <span>6 คอร์ส • 108 ชม. • เฉลยละเอียด</span>
+                    </div>
+                    <span class="sub-price">เริ่ม ฿1,290</span>
+                  </div>
+                  <div class="slide-subject-item" style="--accent: #2563EB; --soft: #EFF6FF;">
+                    <div class="sub-dot-icon">∑</div>
+                    <div class="sub-meta">
+                      <strong>คณิตศาสตร์ ม.1 – ม.6</strong>
+                      <span>6 คอร์ส • 156 ชม. • โจทย์ไล่ระดับ</span>
+                    </div>
+                    <span class="sub-price">เริ่ม ฿1,490</span>
+                  </div>
+                  <div class="slide-subject-item" style="--accent: #0D9488; --soft: #F0FDFA;">
+                    <div class="sub-dot-icon">Aa</div>
+                    <div class="sub-meta">
+                      <strong>ภาษาอังกฤษ ม.1 – ม.6</strong>
+                      <span>6 คอร์ส • 126 ชม. • TGAT & A-Level</span>
+                    </div>
+                    <span class="sub-price">เริ่ม ฿1,390</span>
+                  </div>
+                </div>
+                <div class="slide-footer-bar">
+                  <span>แพ็กเกจครบช่วงชั้น ม.1–ม.3 เริ่มต้น <strong>฿3,490 / เทอม</strong></span>
+                </div>
+              </article>
+
+              <!-- Slide 2: Quiz & Scoring Preview -->
+              <article class="stage-slide" data-slide="1">
+                <div class="slide-header-row">
+                  <div>
+                    <p class="mini-label">ระบบถาม-ตอบ & ให้คะแนนอัตโนมัติ</p>
+                    <h3>ตรวจคำตอบทันที พร้อมคำอธิบายทีละข้อ</h3>
+                  </div>
+                  <span class="chip chip-cobalt">Math ม.2</span>
+                </div>
+                <div class="mock-quiz-preview">
+                  <p class="mock-q-title">สามเหลี่ยมมุมฉากด้านประกอบยาว 6 ซม. และ 8 ซม. ด้านตรงข้ามมุมฉากยาวกี่ ซม.?</p>
+                  <div class="mock-q-options">
+                    <div class="mock-opt">A. 9 ซม.</div>
+                    <div class="mock-opt correct">
+                      <span>B. 10 ซม.</span>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    </div>
+                  </div>
+                  <div class="mock-explain">
+                    <strong>เฉลยละเอียด:</strong> c² = 6² + 8² = 36 + 64 = 100 → c = 10 ซม.
+                  </div>
+                </div>
+                <div class="slide-footer-bar success-tone">
+                  <span>คะแนนรอบล่าสุด: <strong>4 / 4 ข้อ (100%)</strong> • บันทึกเข้าโปรไฟล์แล้ว</span>
+                </div>
+              </article>
+
+              <!-- Slide 3: Progress & Dashboard Preview -->
+              <article class="stage-slide" data-slide="2">
+                <div class="slide-header-row">
+                  <div>
+                    <p class="mini-label">แดชบอร์ดผู้เรียนหลังล็อกอิน</p>
+                    <h3>ติดตามความก้าวหน้าและคะแนนได้ชัดเจน</h3>
+                  </div>
+                  <span class="chip chip-teal">Demo Account</span>
+                </div>
+                <div class="mock-progress-list">
+                  <div class="mock-prog-item">
+                    <div class="mock-prog-top">
+                      <strong>คณิตศาสตร์ ม.3</strong>
+                      <span>68%</span>
+                    </div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 68%; background: #2563EB;"></div></div>
+                  </div>
+                  <div class="mock-prog-item">
+                    <div class="mock-prog-top">
+                      <strong>ภาษาไทย ม.3</strong>
+                      <span>80%</span>
+                    </div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 80%; background: #D9533F;"></div></div>
+                  </div>
+                  <div class="mock-prog-item">
+                    <div class="mock-prog-top">
+                      <strong>ภาษาอังกฤษ ม.3</strong>
+                      <span>52%</span>
+                    </div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 52%; background: #0D9488;"></div></div>
+                  </div>
+                </div>
+                <div class="slide-footer-bar">
+                  <span>ลองกด <strong>เข้าสู่ระบบ</strong> ด้านบนเพื่อทดสอบบัญชีตัวอย่างได้ทันที</span>
+                </div>
+              </article>
+            </div>
+
+            <div class="stage-controls">
+              <button class="stage-dot active" data-target="0" type="button" aria-label="สไลด์ที่ 1"></button>
+              <button class="stage-dot" data-target="1" type="button" aria-label="สไลด์ที่ 2"></button>
+              <button class="stage-dot" data-target="2" type="button" aria-label="สไลด์ที่ 3"></button>
+            </div>
+          </div>
+
+          <!-- Floating Badges -->
+          <div class="floating-card fc-top">
+            <div class="fc-icon fc-check">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <div>
+              <strong>เฉลยละเอียดทุกข้อ</strong>
+              <span>เข้าใจเหตุผล ไม่ต้องเดา</span>
+            </div>
+          </div>
+
+          <div class="floating-card fc-bottom">
+            <div class="fc-icon fc-star">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <div>
+              <strong>4.9 / 5.0 ความพึงพอใจ</strong>
+              <span>ทดลองล็อกอิน 1 คลิกได้เลย</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GRADE ROADMAP STRIP ==================== -->
+    <section class="roadmap-strip">
+      <div class="container">
+        <div class="roadmap-head reveal">
+          <span class="mini-eyebrow">LEARNING PATH</span>
+          <h2>เลือกดูแผนการเรียนได้ตามระดับชั้น</h2>
+        </div>
+        <div class="grade-roadmap reveal" id="gradeRoadmap" data-delay="80">
+          <button class="roadmap-step" data-grade="1" type="button">
+            <span class="step-grade">ม.1</span>
+            <span class="step-desc">ปรับพื้นฐานสู่มัธยม</span>
+          </button>
+          <button class="roadmap-step" data-grade="2" type="button">
+            <span class="step-grade">ม.2</span>
+            <span class="step-desc">ต่อยอดการวิเคราะห์</span>
+          </button>
+          <button class="roadmap-step" data-grade="3" type="button">
+            <span class="step-grade">ม.3</span>
+            <span class="step-desc">เตรียมสอบเข้า ม.4</span>
+          </button>
+          <button class="roadmap-step senior" data-grade="4" type="button">
+            <span class="step-grade">ม.4</span>
+            <span class="step-desc">ปูฐานแน่น ม.ปลาย</span>
+          </button>
+          <button class="roadmap-step senior" data-grade="5" type="button">
+            <span class="step-grade">ม.5</span>
+            <span class="step-desc">เนื้อหาหลักเข้มข้น</span>
+          </button>
+          <button class="roadmap-step senior" data-grade="6" type="button">
+            <span class="step-grade">ม.6</span>
+            <span class="step-desc">TGAT & A-Level</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3 SUBJECTS SHOWCASE ==================== -->
+    <section class="section" id="subjects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="mini-eyebrow">3 หมวดวิชาหลัก</span>
+          <h2>ออกแบบโครงสร้างแยกชัด เรียนเป็นลำดับขั้น</h2>
+          <p>เริ่มต้นจาก 3 วิชาแกนกลางที่มีผู้เรียนต้องการสูงสุด และพร้อมขยายเพิ่มวิชาวิทย์-สังคมในเฟสถัดไป</p>
+        </div>
+
+        <div class="subjects-grid" id="subjectsGrid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== COURSE CATALOG (M.1 - M.6) ==================== -->
+    <section class="section section-alt" id="courses">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="mini-eyebrow">คลังคอร์สเรียนทั้งหมด</span>
+          <h2>ครบทั้ง 18 คอร์ส แยกชั้น ม.1 – ม.6</h2>
+          <p>กรองตามวิชาหรือระดับชั้น กดที่การ์ดเพื่อดูโครงสร้างบทเรียน อาจารย์ผู้สอน และราคาเต็มได้ทันที</p>
+        </div>
+
+        <!-- Filters Toolbar -->
+        <div class="catalog-toolbar reveal" data-delay="60">
+          <div class="filter-group" id="subjectFilters" role="tablist" aria-label="กรองตามหมวดวิชา">
+            <button class="pill-btn active" data-subject="all" type="button">ทั้งหมด (18)</button>
+            <button class="pill-btn" data-subject="thai" type="button">
+              <span class="dot" style="background:#D9533F"></span> ภาษาไทย
+            </button>
+            <button class="pill-btn" data-subject="math" type="button">
+              <span class="dot" style="background:#2563EB"></span> คณิตศาสตร์
+            </button>
+            <button class="pill-btn" data-subject="eng" type="button">
+              <span class="dot" style="background:#0D9488"></span> ภาษาอังกฤษ
+            </button>
+          </div>
+
+          <div class="toolbar-right">
+            <div class="grade-pills" id="gradeFilters" aria-label="กรองตามระดับชั้น">
+              <button class="grade-chip active" data-grade="all" type="button">ทุกชั้น</button>
+              <button class="grade-chip" data-grade="1" type="button">ม.1</button>
+              <button class="grade-chip" data-grade="2" type="button">ม.2</button>
+              <button class="grade-chip" data-grade="3" type="button">ม.3</button>
+              <button class="grade-chip" data-grade="4" type="button">ม.4</button>
+              <button class="grade-chip" data-grade="5" type="button">ม.5</button>
+              <button class="grade-chip" data-grade="6" type="button">ม.6</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-meta-row">
+          <div class="search-box">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input type="text" id="courseSearch" placeholder="ค้นหาคอร์ส เช่น พีทาโกรัส, A-Level, Tense, ม.3..." aria-label="ค้นหาคอร์สเรียน" />
+          </div>
+          <span class="result-count" id="courseResultCount">กำลังแสดง 18 คอร์ส</span>
+        </div>
+
+        <div class="courses-grid" id="coursesGrid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PRICING & CLASS RANGE TABLE ==================== -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="mini-eyebrow">ราคาและแพ็กเกจช่วงชั้น</span>
+          <h2>ชัดเจนตั้งแต่คลาสไหนถึงคลาสไหน ราคาเท่าไหร่</h2>
+          <p>เลือกได้ทั้งแบบรายคอร์ส แพ็กเกจ ม.ต้น (ม.1–ม.3) แพ็กเกจ ม.ปลาย (ม.4–ม.6) หรือ All-Access ครบทั้ง 6 ชั้นปี</p>
+        </div>
+
+        <div class="billing-toggle-wrap reveal">
+          <div class="billing-toggle" role="group" aria-label="เลือกรอบการชำระ">
+            <button class="billing-btn active" data-billing="term" type="button">รายเทอม (6 เดือน)</button>
+            <button class="billing-btn" data-billing="year" type="button">
+              รายปี (12 เดือน)
+              <span class="save-badge">คุ้มกว่าสูงสุด 45%</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="pricing-grid" id="pricingGrid">
+          <!-- Populated by app.js -->
+        </div>
+
+        <!-- Quick Comparison Matrix Table for Executives / Boss -->
+        <div class="matrix-card reveal" data-delay="80">
+          <div class="matrix-head">
+            <div>
+              <h3>ตารางสรุปราคาแยกตามระดับชั้น (ม.1 – ม.6)</h3>
+              <p>แสดงราคาต่อคอร์สแบบเข้าใจง่าย เพื่อให้เปรียบเทียบก่อนตัดสินใจเลือกช่วงชั้นได้ทันที</p>
+            </div>
+            <span class="chip chip-soft" id="matrixBillingLabel">หน่วย: บาท / เทอม</span>
+          </div>
+          <div class="table-scroll">
+            <table class="price-table" id="priceMatrixTable">
+              <thead>
+                <tr>
+                  <th>ระดับชั้น</th>
+                  <th><span class="dot" style="background:#D9533F"></span> ภาษาไทย</th>
+                  <th><span class="dot" style="background:#2563EB"></span> คณิตศาสตร์</th>
+                  <th><span class="dot" style="background:#0D9488"></span> ภาษาอังกฤษ</th>
+                  <th>ซื้อแยกครบ 3 วิชา</th>
+                  <th>แพ็กเกจแนะนำ</th>
+                </tr>
+              </thead>
+              <tbody id="priceMatrixBody">
+                <!-- Populated by app.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE QUIZ & SCORING ==================== -->
+    <section class="section section-alt" id="quiz">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="mini-eyebrow">ระบบถาม-ตอบคำถาม & ให้คะแนน</span>
+          <h2>ทดลองทำข้อสอบจริง พร้อมคะแนนและเฉลยละเอียด</h2>
+          <p>เลือกหมวดวิชาและช่วงชั้น แล้วทดลองตอบคำถามได้ทันที เมื่อส่งคำตอบระบบจะคำนวณคะแนนและอธิบายเหตุผลทีละข้อ</p>
+        </div>
+
+        <div class="quiz-shell reveal" data-delay="60">
+          <div class="quiz-sidebar">
+            <div class="quiz-config-group">
+              <label class="config-label">1. เลือกหมวดวิชา</label>
+              <div class="quiz-subject-btns" id="quizSubjectBtns">
+                <button class="q-select-btn active" data-qsubject="thai" type="button">
+                  <span class="dot" style="background:#D9533F"></span> ภาษาไทย
+                </button>
+                <button class="q-select-btn" data-qsubject="math" type="button">
+                  <span class="dot" style="background:#2563EB"></span> คณิตศาสตร์
+                </button>
+                <button class="q-select-btn" data-qsubject="eng" type="button">
+                  <span class="dot" style="background:#0D9488"></span> ภาษาอังกฤษ
+                </button>
+              </div>
+            </div>
+
+            <div class="quiz-config-group">
+              <label class="config-label">2. เลือกช่วงชั้น</label>
+              <div class="quiz-level-btns" id="quizLevelBtns">
+                <button class="q-level-btn active" data-qlevel="junior" type="button">
+                  <strong>ม.ต้น</strong>
+                  <span>ม.1 – ม.3</span>
+                </button>
+                <button class="q-level-btn" data-qlevel="senior" type="button">
+                  <strong>ม.ปลาย</strong>
+                  <span>ม.4 – ม.6</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="quiz-info-box">
+              <div class="info-row">
+                <span>จำนวนคำถาม</span>
+                <strong>4 ข้อ / ชุด</strong>
+              </div>
+              <div class="info-row">
+                <span>การตรวจคะแนน</span>
+                <strong>อัตโนมัติทันที</strong>
+              </div>
+              <div class="info-row">
+                <span>เฉลยละเอียด</span>
+                <strong>ครบทุกข้อ</strong>
+              </div>
+              <p class="info-note" id="quizLoginHint">
+                เข้าสู่ระบบเพื่อบันทึกประวัติคะแนนลงแดชบอร์ดของฉัน
+              </p>
+            </div>
+          </div>
+
+          <div class="quiz-stage" id="quizStage">
+            <!-- Dynamic Quiz Content rendered by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Q&A COMMUNITY WITH TUTORS ==================== -->
+    <section class="section" id="qa">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="mini-eyebrow">กระดานถาม-ตอบกับติวเตอร์</span>
+          <h2>ติดตรงไหน ถามได้เลย มีครูประจำวิชาช่วยอธิบาย</h2>
+          <p>จำลองระบบ Q&A ที่นักเรียนสามารถเลือกวิชา พิมพ์ข้อสงสัย และรับคำตอบอธิบายประกอบบทเรียน</p>
+        </div>
+
+        <div class="qa-layout reveal" data-delay="60">
+          <!-- Ask Form -->
+          <div class="qa-compose-card">
+            <h3>ฝากคำถามถึงติวเตอร์</h3>
+            <p class="qa-compose-sub">ทดสอบโพสต์คำถามได้ทันที ระบบจะจำลองการตอบกลับจากติวเตอร์ประจำวิชาให้ดูเป็นตัวอย่าง</p>
+            <form id="qaForm" class="qa-form">
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="qaSubject">หมวดวิชา</label>
+                  <select id="qaSubject" required>
+                    <option value="thai">ภาษาไทย</option>
+                    <option value="math" selected>คณิตศาสตร์</option>
+                    <option value="eng">ภาษาอังกฤษ</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="qaGrade">ระดับชั้น</label>
+                  <select id="qaGrade" required>
+                    <option value="ม.1">ม.1</option>
+                    <option value="ม.2">ม.2</option>
+                    <option value="ม.3" selected>ม.3</option>
+                    <option value="ม.4">ม.4</option>
+                    <option value="ม.5">ม.5</option>
+                    <option value="ม.6">ม.6</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="qaInput">คำถามของคุณ</label>
+                <textarea id="qaInput" rows="4" placeholder="เช่น อยากเข้าใจวิธีแยกตัวประกอบพหุนามแบบเร็ว ๆ หรือเทคนิคการจำ Tense ค่ะ..." required></textarea>
+              </div>
+              <button class="btn btn-primary btn-block" type="submit">ส่งคำถาม (Mock)</button>
+            </form>
+          </div>
+
+          <!-- Threads Feed -->
+          <div class="qa-feed-col">
+            <div class="qa-filter-bar" id="qaFilterBar">
+              <button class="pill-btn active" data-qasub="all" type="button">ทั้งหมด</button>
+              <button class="pill-btn" data-qasub="thai" type="button">ภาษาไทย</button>
+              <button class="pill-btn" data-qasub="math" type="button">คณิตศาสตร์</button>
+              <button class="pill-btn" data-qasub="eng" type="button">ภาษาอังกฤษ</button>
+            </div>
+            <div class="qa-list" id="qaList">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXECUTIVE / PROJECT ROADMAP ==================== -->
+    <section class="section section-dark" id="roadmap">
+      <div class="container">
+        <div class="section-heading light reveal">
+          <span class="mini-eyebrow light">PROJECT BRIEF & ROADMAP</span>
+          <h2>พร้อมนำเสนอและต่อยอดสู่ระบบจริง</h2>
+          <p>หน้าเว็บนี้เป็น Interactive Mockup สำหรับนำเสนอแนวคิด UX/UI และโครงสร้างราคา ก่อนเข้าสู่การพัฒนาเต็มรูปแบบ</p>
+        </div>
+
+        <div class="roadmap-cards reveal" data-delay="60">
+          <div class="phase-card active-phase">
+            <span class="phase-tag">Phase 1 • ปัจจุบัน</span>
+            <h3>UX/UI Prototype & Mock Flows</h3>
+            <ul>
+              <li>หน้าแรกสไตล์ Presentation สมูท รองรับมือถือ/iPad</li>
+              <li>หมวดวิชา ไทย คณิต อังกฤษ ครบ ม.1 – ม.6</li>
+              <li>ตารางราคาและแพ็กเกจแยกตามช่วงชั้นชัดเจน</li>
+              <li>ระบบล็อกอินจำลอง ถาม-ตอบ ให้คะแนน และเฉลย</li>
+            </ul>
+          </div>
+          <div class="phase-card">
+            <span class="phase-tag">Phase 2 • พัฒนาระบบหลัก</span>
+            <h3>Backend API & ระบบสมาชิกจริง</h3>
+            <ul>
+              <li>เชื่อมต่อฐานข้อมูลและระบบยืนยันตัวตน (JWT/OAuth)</li>
+              <li>รองรับ API ประสิทธิภาพสูง (เช่น Rust Axum + PostgreSQL)</li>
+              <li>ระบบชำระเงิน PromptPay / บัตรเครดิต และเปิดคอร์สอัตโนมัติ</li>
+              <li>Streaming วิดีโอบทเรียนพร้อมป้องกันการดาวน์โหลด</li>
+            </ul>
+          </div>
+          <div class="phase-card">
+            <span class="phase-tag">Phase 3 • ขยายสเกล</span>
+            <h3>ขยายวิชา & AI ผู้ช่วยเรียน</h3>
+            <ul>
+              <li>เพิ่มหมวดวิทยาศาสตร์ สังคมศึกษา และคอร์สสอบแข่งขัน</li>
+              <li>AI สรุปจุดอ่อนรายบุคคลและแนะนำบทที่ควรทบทวน</li>
+              <li>ระบบรายงานผลผู้ปกครองและแดชบอร์ดผู้บริหาร</li>
+              <li>รองรับแอปมือถือและคลังข้อสอบระดับประเทศ</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-mark">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            </svg>
+          </span>
+          <span class="brand-text">ClassF <span class="brand-sub">Academy</span></span>
+        </a>
+        <p>ต้นแบบแพลตฟอร์มการเรียนรู้ ม.1 – ม.6 สำหรับนำเสนอแนวคิด UX/UI และโครงสร้างหลักสูตร</p>
+      </div>
+      <div class="footer-links">
+        <a href="#subjects">หมวดวิชา</a>
+        <a href="#courses">คอร์สเรียนทั้งหมด</a>
+        <a href="#pricing">ราคาและแพ็กเกจ</a>
+        <a href="#quiz">ทดลองทำข้อสอบ</a>
+        <a href="#qa">ถาม-ตอบ</a>
+      </div>
+      <div class="footer-note">
+        <span>© 2026 ClassF Academy (Mockup Demo)</span>
+        <span>ข้อมูลคอร์สและราคาเป็นตัวเลขตัวอย่างเพื่อการนำเสนอ</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== LOGIN / SIGNUP MODAL ==================== -->
+  <div class="modal-backdrop" id="authModal" aria-hidden="true">
+    <div class="modal-panel modal-sm" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+      <button class="modal-close" data-close="authModal" type="button" aria-label="ปิดหน้าต่าง">&times;</button>
+      <div class="modal-head">
+        <span class="mini-eyebrow">ระบบสมาชิก (MOCK)</span>
+        <h3 id="authModalTitle">เข้าสู่ระบบ ClassF Academy</h3>
+        <p>ล็อกอินเพื่อบันทึกคอร์สที่ลงทะเบียน ประวัติคะแนนสอบ และฝากคำถามถึงติวเตอร์</p>
+      </div>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-authtab="login" type="button">เข้าสู่ระบบ</button>
+        <button class="auth-tab" data-authtab="register" type="button">สมัครสมาชิก</button>
+      </div>
+
+      <form id="authForm" class="auth-form">
+        <div class="form-field register-only hidden">
+          <label for="authName">ชื่อ - นามสกุล</label>
+          <input type="text" id="authName" placeholder="เช่น ภัทรพล ใจดี" />
+        </div>
+        <div class="form-field register-only hidden">
+          <label for="authGrade">ระดับชั้นปัจจุบัน</label>
+          <select id="authGrade">
+            <option value="ม.1">ม.1</option>
+            <option value="ม.2">ม.2</option>
+            <option value="ม.3" selected>ม.3</option>
+            <option value="ม.4">ม.4</option>
+            <option value="ม.5">ม.5</option>
+            <option value="ม.6">ม.6</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="authEmail">อีเมล</label>
+          <input type="email" id="authEmail" placeholder="name@example.com" required />
+        </div>
+        <div class="form-field">
+          <label for="authPassword">รหัสผ่าน</label>
+          <input type="password" id="authPassword" placeholder="อย่างน้อย 4 ตัวอักษร" required />
+        </div>
+        <button class="btn btn-primary btn-block" id="authSubmitBtn" type="submit">เข้าสู่ระบบ</button>
+      </form>
+
+      <div class="demo-login-section">
+        <span class="demo-divider">หรือเข้าสู่ระบบด่วนเพื่อนำเสนอ</span>
+        <div class="demo-btn-row">
+          <button class="demo-acc-btn" data-demo="demo-m3" type="button">
+            <strong>น้องภูมิ (ม.3)</strong>
+            <span>แพ็กเกจ ม.ต้น • 3 คอร์ส</span>
+          </button>
+          <button class="demo-acc-btn" data-demo="demo-m6" type="button">
+            <strong>น้องมายด์ (ม.6)</strong>
+            <span>แพ็กเกจ ม.ปลาย • 3 คอร์ส</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== COURSE DETAIL MODAL ==================== -->
+  <div class="modal-backdrop" id="courseModal" aria-hidden="true">
+    <div class="modal-panel modal-lg" role="dialog" aria-modal="true" aria-labelledby="courseModalTitle">
+      <button class="modal-close" data-close="courseModal" type="button" aria-label="ปิดหน้าต่าง">&times;</button>
+      <div id="courseModalContent">
+        <!-- Populated by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STUDENT DASHBOARD DRAWER ==================== -->
+  <div class="drawer-backdrop" id="dashboardDrawer" aria-hidden="true">
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="แดชบอร์ดผู้เรียน">
+      <div class="drawer-head">
+        <div>
+          <span class="mini-eyebrow">โปรไฟล์ผู้เรียน</span>
+          <h3 id="dashUserName">แดชบอร์ดของฉัน</h3>
+        </div>
+        <button class="modal-close static" data-close="dashboardDrawer" type="button" aria-label="ปิดแดชบอร์ด">&times;</button>
+      </div>
+      <div class="drawer-body" id="dashboardContent">
+        <!-- Populated by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
