@@ -721,9 +721,9 @@ function renderQa() {
 }
 
 const TUTOR_BY_SUBJECT = {
-  thai: 'ครูพิมพ์ชนก วัฒนากูล',
-  math: 'ครูณัฐพล ศิริเจริญ',
-  eng: 'ครูกานต์พิชชา ลีลาวงศ์'
+  thai: 'ครูพี่แบม',
+  math: 'ครูพี่แบม',
+  eng: 'ครูพี่แบม'
 };
 
 function setupQaForm() {
